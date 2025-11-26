@@ -1,2 +1,11 @@
 AIM: Create an Android Application that includes Login and Registration screens using Jetpack Compose.
-OUTPUT : <img width="1919" height="1016" alt="image" src="https://github.com/user-attachments/assets/f3e976a3-f8e3-4bfe-84f9-e86348b7c888" />
+
+LOGIN SCREEN 
+
+OUTPUT : 
+     <img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/f9239116-fd58-45e1-bfa9-668a025785bf" />
+
+REGESTRATION SCREEN 
+
+ OUTPUT :
+    <img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/555c9914-8979-48de-b918-180a2b12d5e4" />
